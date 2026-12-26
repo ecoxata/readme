@@ -2,7 +2,7 @@
 
 **Hotel EcoXata** es un ecohotel con acceso directo a la playa y operación 100% impulsada por energía solar, diseñado para ofrecer una experiencia de descanso sostenible, contacto con la naturaleza y hospitalidad consciente. 
 
-Operamos bajo **Inversiones Grobma S.A.S.** en un ecosistema que integra hospedaje exclusivo, gastronomía costera, bienestar y actividades al aire libre.
+Operamos bajo **EcoXata** en un ecosistema que integra hospedaje exclusivo, gastronomía costera, bienestar y actividades al aire libre.
 
 ---
 
